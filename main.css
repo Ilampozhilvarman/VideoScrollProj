@@ -17,4 +17,13 @@ iframe {
     height: 100vh;
     border: none;
     display: block;
+    transition: transform 0.6s ease-in;
+}
+
+.left {
+    transform: translateX(-100vw);
+}
+
+.right {
+    transform: translateX(100vw);
 }
